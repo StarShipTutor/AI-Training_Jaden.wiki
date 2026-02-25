@@ -1,5 +1,5 @@
 ## Prompting AIs
-[Parent Page](Models)
+[Parent Page](Home)
 
 ## Our Operating Method
 
