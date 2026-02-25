@@ -9,7 +9,7 @@ They each have their own platforms and can be embedded in other tools as well.
 
 ---
 
-### ChatGPT - [Page]()
+### ChatGPT - [Page](ChatGPT-Main-Page)
 - **Owner:** OpenAI  
 - **Best Use:** General-purpose reasoning, structured writing, coding assistance, and agent orchestration.  
 - **Description:** A frontier large language model platform optimized for reasoning, tool use, coding, document drafting, and multi-step problem solving. Strong ecosystem support including custom GPTs, API access, and enterprise-grade deployments.
