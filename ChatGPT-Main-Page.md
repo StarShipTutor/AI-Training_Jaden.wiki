@@ -1,7 +1,7 @@
 ## ChatGPT Main Page
 [Parent Page](Models)
 
-Owner: OpenAI
+Owner: OpenAI<br>
 Best Use: General-purpose reasoning, structured writing, coding assistance, and agent orchestration.
 
 Web Page : []()
