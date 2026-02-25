@@ -1,3 +1,6 @@
+## Prompting AIs
+[Parent Page](Models)
+
 ## Our Operating Method
 
 We do not use an AI as a question-answer machine.
