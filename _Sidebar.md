@@ -6,9 +6,7 @@
 - [[Simple Agents]]
 - [[AI IDEs]]
 
----
-
-## Commercial
+## Commercial Real Estate 
 
 - [[Market Modeling]]
 - [[Jobs Market Modeling]]
