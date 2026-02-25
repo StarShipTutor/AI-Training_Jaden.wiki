@@ -2,10 +2,10 @@
 
 ## AI Topics
 * Models - [Page](Models)
-* Platforms - [Page]()
-* Prompting - [Page]()
-* Building Agents - [Page]()
-* AI IDEs - [Page]()
+* Platforms - [Page](Platforms)
+* Prompting - [Page](Prompting)
+* Building Agents - [Page](Building-Agents)
+* AI IDEs - [Page](AI-IDEs)
 
 # Comercial Real Estate
 * Market Modeling - [Page]()
