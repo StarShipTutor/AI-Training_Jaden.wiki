@@ -1,6 +1,5 @@
-[← Back to Home](Home)
-
-# Simple Agents
+## Simple Agents
+[Parent Page](Home)
 
 Simple agents are structured AI workflows designed to complete a specific task with limited autonomy.
 
