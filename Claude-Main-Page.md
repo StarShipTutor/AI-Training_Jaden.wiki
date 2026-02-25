@@ -1,2 +1,2 @@
-## ChatGPT Main Page
+## Claude Main Page
 [Parent Page](Models)
