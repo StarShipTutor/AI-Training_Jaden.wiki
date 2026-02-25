@@ -1,7 +1,7 @@
 ## AI Training with a focus on commercial real estate
 
 ## AI Topics
-* Models - [Page]()
+* Models - [Page](Models)
 * Platforms - [Page]()
 * Prompting - [Page]()
 * Building Agents - [Page]()
