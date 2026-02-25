@@ -3,7 +3,7 @@
 
 This is just to provide a starting point for prompting AIs. We will do much more as we work through the training.
 
-Prompting is the practice of giving clear, structured instructions to an AI model in order to produce useful, reliable outputs.
+Prompting ( Prompt Engineering ) is the practice of giving clear, structured instructions to an AI model in order to produce useful, reliable outputs.
 
 AI models do not “understand” intent the way humans do. They respond to patterns in language. The quality of the output depends heavily on the clarity, structure, and completeness of the input.
 
