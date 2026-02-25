@@ -11,51 +11,50 @@ They each have their own platforms and can be embedded in other tools as well.
 
 ### ChatGPT
 - **Owner:** OpenAI  
-- **Best Use:** \<One sentence on best use case\>  
-- **Description:** \<Short description of model capabilities\>
+- **Best Use:** General-purpose reasoning, structured writing, coding assistance, and agent orchestration.  
+- **Description:** A frontier large language model platform optimized for reasoning, tool use, coding, document drafting, and multi-step problem solving. Strong ecosystem support including custom GPTs, API access, and enterprise-grade deployments.
 
 ---
 
 ### Claude
 - **Owner:** Anthropic  
-- **Best Use:** \<One sentence on best use case\>  
-- **Description:** \<Short description of model capabilities\>
+- **Best Use:** Long-document analysis, policy drafting, safety-conscious workflows, and structured business writing.  
+- **Description:** A large language model designed with a strong emphasis on constitutional AI and safety. Particularly effective for long context windows, document synthesis, and thoughtful analytical writing.
 
 ---
 
 ### Gemini
 - **Owner:** Google  
-- **Best Use:** \<One sentence on best use case\>  
-- **Description:** \<Short description of model capabilities\>
+- **Best Use:** Integration with Google Workspace, multimodal tasks, and enterprise productivity environments.  
+- **Description:** A multimodal large language model integrated deeply into Google’s ecosystem (Docs, Sheets, Gmail, etc.). Strong for productivity augmentation, research, and cross-format reasoning.
 
 ---
 
 ### Perplexity
 - **Owner:** Perplexity AI  
-- **Best Use:** \<One sentence on best use case\>  
-- **Description:** \<Short description of model capabilities\>
+- **Best Use:** Web-grounded research, citation-backed summaries, and rapid topic exploration.  
+- **Description:** A research-oriented AI platform that combines large language models with live web retrieval to produce citation-supported answers. Particularly useful for fact-finding and discovery workflows.
 
 ---
 
 ## Not Trusted Models
 
-These are models or categories that are **not recommended** due to trust, reliability, or alignment concerns.  
-You can expand this list with reasoning and notes.
+These are models or categories that are **not recommended** due to trust, reliability, geopolitical risk, or alignment concerns.
 
 ---
 
 ### Chinese Models
-- **Owner:** Various Chinese AI companies  
-- **Notes:** \<Why not trusted, issues, concerns\>
+- **Owner:** Various Chinese AI companies (e.g., Baidu, Alibaba, Tencent)  
+- **Notes:** Potential regulatory influence from the Chinese government, data governance concerns, and alignment constraints that may conflict with Western enterprise compliance or privacy standards.
 
 ---
 
 ### Grok
 - **Owner:** xAI  
-- **Notes:** \<Why not trusted, issues, concerns\>
+- **Notes:** Rapid iteration model integrated into social media platforms. Concerns include inconsistent reliability, limited enterprise governance controls, and higher volatility in outputs compared to more mature enterprise platforms.
 
 ---
 
 ### Others
-- **Owner:** \<Company Name\>  
-- **Notes:** \<List other models and reasoning\>
+- **Owner:** Varies  
+- **Notes:** Any model lacking clear enterprise governance, documented safety alignment processes, transparent ownership, or API stability should be evaluated cautiously before production use.
