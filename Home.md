@@ -10,8 +10,8 @@
 # Comercial Real Estate
 These pages are not yet filled in
 
-* Market Modeling - [Page]()
-* Jobs Market Modeling - [Page]()
-* Financial Modeling - [Page]()
-* Projects and Presentations - [Page]()
+* Market Modeling - [Page](Market-Modeling)
+* Jobs Market Modeling - [Page](Jobs-Market-Modeling)
+* Financial Modeling - [Page](Financial-Modeling)
+* Projects and Presentations - [Page](Projects-and-Presentations)
 
