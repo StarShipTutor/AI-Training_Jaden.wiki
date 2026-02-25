@@ -1,5 +1,5 @@
 ## Ai Models
-
+[Parent Page](Home)
 ## Recommended Models
 
 These are the highly recommended commercially available models.<br>
