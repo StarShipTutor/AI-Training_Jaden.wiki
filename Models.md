@@ -2,6 +2,13 @@
 
 # AI Models
 
+## Important Distinction
+
+- A **Company** builds AI systems (e.g., OpenAI, Anthropic, Google).
+- A **Model** is the underlying reasoning engine (e.g., GPT-5, Claude 4, Gemini 1.5).
+- A **Platform** is where you interact with the model (ChatGPT app, Claude app, Gemini in Docs).
+- An **API** allows developers to embed models into other software.
+
 ## Recommended Models
 
 These are the highly recommended commercially available models.  
