@@ -1,2 +1,2 @@
-## ChatGPT Main Page
+## Gemini Main Page
 [Parent Page](Models)
