@@ -11,19 +11,19 @@ They each have their own platforms and can be embedded in other tools as well.
 > * Description  - < Short description >
 
 
-* Claude - [Page]()
+* Claude - [Page](Claude-Main-Page)
 > * Owner - <name>
 > * Best Use - < one sentence >
 > * Description  - < Short description >
 
 
-* Gemini - [Page]()
+* Gemini - [Page](Gemini-Main-Page)
 > * Owner - <name>
 > * Best Use - < one sentence >
 > * Description  - < Short description >
 
 
-* Perplexity - [Page]()
+* Perplexity - [Page](Perplexity-Main-Page)
 > * Owner - <name>
 > * Best Use - < one sentence >
 > * Description  - < Short description >
