@@ -3,7 +3,7 @@
 ## Recommended Models
 
 These are the highly recommended commercially available models.<br>
-They each have their own planforms and may be embedded in other tools.
+They each have their own platforms and can be embedded in other tools as well.
 
 * ChatGPT - [Page]()
 > * Owner - <name>
