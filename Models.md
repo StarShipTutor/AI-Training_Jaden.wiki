@@ -9,28 +9,28 @@ They each have their own platforms and can be embedded in other tools as well.
 
 ---
 
-### ChatGPT
+### ChatGPT - [Page]()
 - **Owner:** OpenAI  
 - **Best Use:** General-purpose reasoning, structured writing, coding assistance, and agent orchestration.  
 - **Description:** A frontier large language model platform optimized for reasoning, tool use, coding, document drafting, and multi-step problem solving. Strong ecosystem support including custom GPTs, API access, and enterprise-grade deployments.
 
 ---
 
-### Claude
+### Claude - [Page]()
 - **Owner:** Anthropic  
 - **Best Use:** Long-document analysis, policy drafting, safety-conscious workflows, and structured business writing.  
 - **Description:** A large language model designed with a strong emphasis on constitutional AI and safety. Particularly effective for long context windows, document synthesis, and thoughtful analytical writing.
 
 ---
 
-### Gemini
+### Gemini - [Page]()
 - **Owner:** Google  
 - **Best Use:** Integration with Google Workspace, multimodal tasks, and enterprise productivity environments.  
 - **Description:** A multimodal large language model integrated deeply into Google’s ecosystem (Docs, Sheets, Gmail, etc.). Strong for productivity augmentation, research, and cross-format reasoning.
 
 ---
 
-### Perplexity
+### Perplexity - [Page]()
 - **Owner:** Perplexity AI  
 - **Best Use:** Web-grounded research, citation-backed summaries, and rapid topic exploration.  
 - **Description:** A research-oriented AI platform that combines large language models with live web retrieval to produce citation-supported answers. Particularly useful for fact-finding and discovery workflows.
