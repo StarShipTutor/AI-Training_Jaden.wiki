@@ -1,6 +1,6 @@
-# Simple Agents and Agentic Workflows
+[← Back to Home](Home)
 
-[Parent Page](Home)
+# Simple Agents
 
 Simple agents are structured AI workflows designed to complete a specific task with limited autonomy.
 
