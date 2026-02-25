@@ -88,7 +88,7 @@ It is not a beginner productivity tool. It operates at the system-design level.
 
 ---
 
-# Cowork
+# Claude Cowork
 
 - **Owner:** Anthropic 
 - **Best Use:** Embedding AI into structured professional workflows  
