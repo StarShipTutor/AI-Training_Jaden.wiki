@@ -3,6 +3,10 @@
 ## Recommended Models
 
 * ChatGPT 
- * Owner - <name>
+> * Owner - <name>
+> * Best Use - < one sentence >
+> * Description  - < Short description >
+
+
 
 ## Not Trusted Models
