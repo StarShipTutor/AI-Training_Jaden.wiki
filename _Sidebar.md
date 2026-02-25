@@ -1,10 +1,6 @@
 ## AI Topics
 
 - [[Models]]
-- [[ChatGPT Main Page]]
-- [[Gemini]]
-- [[Claude]]
-- [[Perplexity]]
 - [[Platforms]]
 - [[Prompting]]
 - [[Simple Agents]]
