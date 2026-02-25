@@ -16,21 +16,21 @@ They each have their own platforms and can be embedded in other tools as well.
 
 ---
 
-### Claude - [Page]()
+### Claude - [Page](Claude-Main-Page)
 - **Owner:** Anthropic  
 - **Best Use:** Long-document analysis, policy drafting, safety-conscious workflows, and structured business writing.  
 - **Description:** A large language model designed with a strong emphasis on constitutional AI and safety. Particularly effective for long context windows, document synthesis, and thoughtful analytical writing.
 
 ---
 
-### Gemini - [Page]()
+### Gemini - [Page](Gemini-Main-Page)
 - **Owner:** Google  
 - **Best Use:** Integration with Google Workspace, multimodal tasks, and enterprise productivity environments.  
 - **Description:** A multimodal large language model integrated deeply into Google’s ecosystem (Docs, Sheets, Gmail, etc.). Strong for productivity augmentation, research, and cross-format reasoning.
 
 ---
 
-### Perplexity - [Page]()
+### Perplexity - [Page](Perplexity-Main-Page)
 - **Owner:** Perplexity AI  
 - **Best Use:** Web-grounded research, citation-backed summaries, and rapid topic exploration.  
 - **Description:** A research-oriented AI platform that combines large language models with live web retrieval to produce citation-supported answers. Particularly useful for fact-finding and discovery workflows.
