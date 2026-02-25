@@ -1,4 +1,4 @@
-[← Back to Home](Home)
+[Parent Page](Home)
 
 # AI Models
 
