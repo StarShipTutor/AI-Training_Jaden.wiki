@@ -73,7 +73,7 @@ Most AI failures in organizations occur when chat interfaces are used where stru
 
 # Antigravity
 
-- **Owner:** <Specify if internal or organization-specific>  
+- **Owner:** Google 
 - **Best Use:** Multi-agent experimentation and advanced workflow orchestration  
 - **Description:** Antigravity is an advanced development environment for building and coordinating structured AI agents. It allows multiple agents to interact under defined constraints and workflows.
 
@@ -90,7 +90,7 @@ It is not a beginner productivity tool. It operates at the system-design level.
 
 # Cowork
 
-- **Owner:** <Specify>  
+- **Owner:** Anthropic 
 - **Best Use:** Embedding AI into structured professional workflows  
 - **Description:** Cowork is designed to integrate AI into operational processes within organizations. It supports structured collaboration between humans and AI inside work systems.
 
