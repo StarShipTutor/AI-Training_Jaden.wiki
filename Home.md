@@ -4,7 +4,7 @@
 * Models - [Page](Models)
 * Platforms - [Page](Platforms)
 * Prompting - [Page](Prompting)
-* Building Agents - [Page](Building-Agents)
+* Simple Agents - [Page](Simple-Agents)
 * AI IDEs - [Page](AI-IDEs)
 
 # Comercial Real Estate
