@@ -7,7 +7,7 @@
 * Simple Agents - [Page](Simple-Agents)
 * AI IDEs - [Page](AI-IDEs)
 
-# Comercial Real Estate
+# Commercial Real Estate
 These pages are not yet filled in
 
 * Market Modeling - [Page](Market-Modeling)
