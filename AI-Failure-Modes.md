@@ -16,3 +16,13 @@ Hallucination occurs when an AI system generates information that sounds plausib
 
 World Failure occurs when an AI system applies the wrong model of the situation—the wrong “world”—to the problem it is trying to solve. In this case the reasoning may be internally consistent and technically correct, but it operates within assumptions that do not match the user’s intent or the real environment. For example, an AI might interpret a practical business question as a purely technical optimization problem, or answer a beginner’s question as if the audience were an expert. Because the response can appear coherent and well-reasoned, World Failure is often harder to detect than simple factual errors. Recognizing when an AI has selected the wrong interpretive frame is therefore an important skill in using AI systems effectively.
 
+### Other AI Failure Modes - [Page](Other-AI-Failure-Modes)
+
+The three failure modes described above—Hypoxia, Hallucination, and World Failure—
+capture the most common structural problems observed in AI-assisted reasoning.
+However, real-world use reveals additional behaviors that do not always fit neatly
+into these categories.
+
+This section briefly introduces several other important AI failure patterns.
+These are not part of the core framework but are useful to recognize in practice,
+especially when working with complex workflows or agent systems.
