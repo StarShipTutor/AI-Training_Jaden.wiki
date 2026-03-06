@@ -12,19 +12,19 @@ Memory systems allow AI tools to move from isolated responses toward sustained c
 
 Several different types of memory are typically used in AI systems and agent-based workflows:
 
-**Conversation Memory**
+**Conversation Memory**<br>
 This is the short-term memory contained within a single conversation or prompt window. It allows the system to reference earlier parts of the discussion, but it is limited in length and usually disappears once the session ends.
 
-**Working Memory**
+**Working Memory**<br>
 Working memory stores the active information needed to complete a current task. For example, an AI helping with a report might track the topic, required format, and key sources being used. This memory is temporary but persists during the task.
 
-**Long-Term Memory**
+**Long-Term Memory**<br>
 Long-term memory stores information that should persist across many sessions. This can include organizational knowledge, project documentation, or previous results. Systems such as databases, knowledge bases, or structured document repositories often serve this role.
 
-**External Knowledge Retrieval**
+**External Knowledge Retrieval**<br>
 Some AI systems connect to external data sources and retrieve relevant information when needed. This approach, often called retrieval-augmented generation, allows the AI to ground its responses in verified documents rather than relying only on internal training data.
 
-**Agent Memory**
+**Agent Memory**<br>
 In multi-agent systems, individual agents may maintain their own task histories, goals, and results. Shared memory structures allow multiple agents to coordinate work and avoid repeating the same steps or making conflicting decisions.
 
 ### Designing Memory for AI Workflows
