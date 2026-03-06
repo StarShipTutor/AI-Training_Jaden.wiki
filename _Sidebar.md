@@ -3,7 +3,7 @@
 ## AI Topics
 
 - [[Models]]
-- [[Failure-Modes]]
+- [[Failure Modes]]
 - [[Memory]]
 - [[Platforms]]
 - [[Prompting]]
