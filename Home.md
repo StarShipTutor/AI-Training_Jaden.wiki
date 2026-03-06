@@ -2,6 +2,8 @@
 
 ## AI Topics
 * Models - [Page](Models)
+* Failure Modes - [Page](Failure-Modes)
+* Memory - [Page](Memory)
 * Platforms - [Page](Platforms)
 * Prompting - [Page](Prompting)
 * Simple Agents - [Page](Simple-Agents)
