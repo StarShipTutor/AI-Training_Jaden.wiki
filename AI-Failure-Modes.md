@@ -2,7 +2,7 @@
 
 ## Introduction to AI Failure Modes
 
-Artificial intelligence systems are powerful tools for reasoning, pattern recognition, and decision support, but like all complex systems they exhibit predictable patterns of failure. Just as aviation, medicine, and civil engineering study accidents to improve safety, understanding how AI systems fail is essential to using them responsibly. The purpose of this section is to establish a clear vocabulary for discussing AI reliability so that organizations can design workflows and systems that anticipate and manage these behaviors rather than being surprised by them.
+Artificial intelligence systems are powerful tools for reasoning, pattern recognition, and decision support, but like all complex systems they exhibit predictable patterns of failure. Just as aviation, medicine, and civil engineering study accidents to improve safety, understanding how AI systems fail is essential to using them responsibly. The purpose of this section is to establish a clear vocabulary for discussing AI reliability so that we can design workflows and systems that anticipate and manage these behaviors rather than being surprised by them.
 
 ## Hypoxia - [Page](AI-Hypoxia)
 
