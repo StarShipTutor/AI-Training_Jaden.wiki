@@ -3,6 +3,8 @@
 ## AI Topics
 
 - [[Models]]
+- [[Failure-Modes]]
+- [[Memory]]
 - [[Platforms]]
 - [[Prompting]]
 - [[Simple Agents]]
