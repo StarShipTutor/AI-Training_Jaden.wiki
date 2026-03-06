@@ -12,7 +12,7 @@ Hypoxia describes a condition in which an AI system loses continuity of context 
 
 Hallucination occurs when an AI system generates information that sounds plausible but is factually incorrect or unsupported by evidence. Because language models are designed to produce coherent text, they may fill gaps in knowledge with confident-sounding statements even when reliable information is unavailable. While hallucinations are often discussed as simple factual errors, they can also include fabricated references, invented explanations, or incorrect interpretations presented with high confidence.
 
-## World Failure
+## World Failure - [Page](AI-World-Failure)
 
 World Failure occurs when an AI system applies the wrong model of the situation—the wrong “world”—to the problem it is trying to solve. In this case the reasoning may be internally consistent and technically correct, but it operates within assumptions that do not match the user’s intent or the real environment. For example, an AI might interpret a practical business question as a purely technical optimization problem, or answer a beginner’s question as if the audience were an expert. Because the response can appear coherent and well-reasoned, World Failure is often harder to detect than simple factual errors. Recognizing when an AI has selected the wrong interpretive frame is therefore an important skill in using AI systems effectively.
 
