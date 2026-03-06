@@ -1,12 +1,14 @@
 ## AI Hypoxia
 
-### Introduction 
 
-### Symptoms  
+### What Hypoxia Means
+Hypoxia occurs when an AI system loses continuity of context or state while continuing to generate responses. The model may still produce fluent, confident language, but it is no longer fully anchored to the information, assumptions, or goals that should guide the answer. The result is reasoning that gradually drifts away from the original problem. Like oxygen deprivation in humans, the system appears functional on the surface while its internal awareness of the situation is fading.
 
-### Posible Causes 
+### How Hypoxia Appears in Practice
+In everyday use, hypoxia often appears when a conversation becomes long or when a task involves many steps. The AI may forget an earlier constraint, ignore an important assumption, or begin solving a slightly different problem than the one originally asked. Users may notice that the response seems logical but no longer addresses the exact question being discussed. Because the system remains articulate and confident, this shift can be easy to miss.
 
-### Posible Remedies 
+### Why Hypoxia Happens
+Modern AI systems do not maintain a persistent internal memory in the same way humans do. Instead, they operate by processing a limited window of recent information and generating the most likely continuation of the conversation. As discussions grow longer or more complex, important details can fall outside the system’s active context. When this happens, the model fills the gap with reasonable assumptions, which can slowly pull the reasoning away from the original task.
 
- 
-
+### How to Manage Hypoxia
+The best defense against hypoxia is to deliberately maintain context during AI-assisted work. Users can periodically restate key goals, constraints, or assumptions to ensure the system remains aligned with the task. Breaking complex problems into smaller steps and confirming intermediate results also helps maintain continuity. In professional environments, structured workflows and written summaries can act as “oxygen” for the system—keeping both the AI and the human users anchored to the same understanding of the problem.
