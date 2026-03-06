@@ -1,4 +1,5 @@
 ## AI World Failure
+[Parent Page](AI-Failure-Modes)
 
 ### What World Failure Means
 
