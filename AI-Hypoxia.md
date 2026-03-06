@@ -1,5 +1,5 @@
 ## AI Hypoxia
-
+[Parent Page](AI-Failure-Modes)
 
 ### What Hypoxia Means
 Hypoxia occurs when an AI system loses continuity of context or state while continuing to generate responses. The model may still produce fluent, confident language, but it is no longer fully anchored to the information, assumptions, or goals that should guide the answer. The result is reasoning that gradually drifts away from the original problem. Like oxygen deprivation in humans, the system appears functional on the surface while its internal awareness of the situation is fading.
