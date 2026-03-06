@@ -2,7 +2,7 @@
 
 ## AI Topics
 * Models - [Page](Models)
-* Failure Modes - [Page](Failure-Modes)
+* Failure Modes - [Page](AI-Failure-Modes)
 * Memory - [Page](Memory)
 * Platforms - [Page](Platforms)
 * Prompting - [Page](Prompting)
