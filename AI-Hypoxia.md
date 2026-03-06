@@ -1,12 +1,12 @@
 ## AI Hypoxia
 
-## Introduction 
+### Introduction 
 
-## Symptoms  
+### Symptoms  
 
-## Posible Causes 
+### Posible Causes 
 
-## Posible Remedies 
+### Posible Remedies 
 
  
 
