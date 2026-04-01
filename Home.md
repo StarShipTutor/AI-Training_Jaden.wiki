@@ -1,7 +1,7 @@
 ## AI Training with a focus on commercial real estate
 
 ## AI Topics
-* Models - [Page](Models)
+* AI Models - [Page](Models)
 * Failure Modes - [Page](AI-Failure-Modes)
 * Memory - [Page](Memory)
 * Platforms - [Page](Platforms)
