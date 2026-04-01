@@ -1,4 +1,4 @@
-[Parent Page]()
+[Parent Page](AI-Generated-Spreadsheet-Workflow)
 
 **Workbook as Testable Chunks** means treating a spreadsheet not as one big artifact to “finish,” but as a sequence of small, verifiable constructions. Each chunk does one job, has a clear expected output, and can be checked before the next chunk is built.
 
