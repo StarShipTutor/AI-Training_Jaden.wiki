@@ -1,5 +1,5 @@
 ## Generic 15 Slide NSDD Deck
-[Parent Page](Home)
+[Parent Page](AI-Generated-Presentations)
 
 Narrative Storytelling with Data and Diagrams ( NSDD )
 
